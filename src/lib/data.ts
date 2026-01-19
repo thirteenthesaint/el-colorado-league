@@ -100,15 +100,15 @@ export function getPlayerById(id: string): Player | undefined {
 }
 
 export function getFixtures(): Fixture[] {
-  return seedData.fixtures;
+  return seedData.fixtures as Fixture[];
 }
 
 export function getFixturesByRound(round: number): Fixture[] {
-  return seedData.fixtures.filter(fixture => fixture.round === round);
+  return (seedData.fixtures as Fixture[]).filter(fixture => fixture.round === round);
 }
 
 export function getFixturesByTeam(teamId: string): Fixture[] {
-  return seedData.fixtures.filter(fixture => fixture.home === teamId || fixture.away === teamId);
+  return (seedData.fixtures as Fixture[]).filter(fixture => fixture.home === teamId || fixture.away === teamId);
 }
 
 export function getStandings(): Standing[] {
@@ -124,9 +124,9 @@ export function getTopScorers(): (TopScorer & { player: Player; team: Team })[] 
 }
 
 export function getUpcomingFixtures(): Fixture[] {
-  return seedData.fixtures.filter(f => f.status === 'scheduled').slice(0, 4);
+  return (seedData.fixtures as Fixture[]).filter(f => f.status === 'scheduled').slice(0, 4);
 }
 
 export function getRecentResults(): Fixture[] {
-  return seedData.fixtures.filter(f => f.status === 'completed').slice(-4);
+  return (seedData.fixtures as Fixture[]).filter(f => f.status === 'completed').slice(-4);
 }
