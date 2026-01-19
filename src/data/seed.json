@@ -1,0 +1,78 @@
+{
+  "league": {
+    "name": "El Colorado League",
+    "location": "Bungoma County, Kenya",
+    "season": "2026",
+    "tier": "Top Division",
+    "description": "El Colorado League is Bungoma County's premier football competition, organized with professional standards similar to top global leagues.",
+    "branding": {
+      "primary": "#8B5CF6",
+      "secondary": "#E11D48",
+      "background": "#071022"
+    }
+  },
+  "teams": [
+    {"id": "T1", "name": "Bungoma United", "slug": "bungoma-united", "ground": "Bungoma Stadium", "founded": 1985, "colors": {"primary": "#1E40AF", "secondary": "#FBBF24"}, "description": "The pride of Bungoma town, known for their attacking style and passionate fanbase."},
+    {"id": "T2", "name": "Mount Elgon FC", "slug": "mount-elgon-fc", "ground": "Elgon Field", "founded": 1990, "colors": {"primary": "#059669", "secondary": "#FFFFFF"}, "description": "Named after the majestic mountain, they play with strength and determination."},
+    {"id": "T3", "name": "Kimilili Rovers", "slug": "kimilili-rovers", "ground": "Kimilili Grounds", "founded": 1988, "colors": {"primary": "#DC2626", "secondary": "#000000"}, "description": "A club with rich history and a tradition of developing young talent."},
+    {"id": "T4", "name": "Chesikaki Stars", "slug": "chesikaki-stars", "ground": "Chesikaki Park", "founded": 1995, "colors": {"primary": "#7C3AED", "secondary": "#F59E0B"}, "description": "The rising stars of the league with an exciting young squad."},
+    {"id": "T5", "name": "Elgon Warriors", "slug": "elgon-warriors", "ground": "Warrior Stadium", "founded": 1992, "colors": {"primary": "#B91C1C", "secondary": "#1F2937"}, "description": "Known for their defensive solidity and warrior spirit."},
+    {"id": "T6", "name": "Singoreti FC", "slug": "singoreti-fc", "ground": "Singoreti Field", "founded": 1998, "colors": {"primary": "#0891B2", "secondary": "#ECFEFF"}, "description": "A community club with strong local support and technical football."},
+    {"id": "T7", "name": "Kosele FC", "slug": "kosele-fc", "ground": "Kosele Arena", "founded": 2000, "colors": {"primary": "#EA580C", "secondary": "#1C1917"}, "description": "The newest club in the league but already making waves."},
+    {"id": "T8", "name": "Webuye City", "slug": "webuye-city", "ground": "Webuye Sports Complex", "founded": 1987, "colors": {"primary": "#4F46E5", "secondary": "#E0E7FF"}, "description": "The industrial town's pride with a modern approach to football."}
+  ],
+  "players": [
+    {"id": "P1", "teamId": "T1", "name": "Steve Namulala", "slug": "steve-namulala", "position": "GK", "number": 1, "apps": 14, "goals": 0, "age": 28},
+    {"id": "P2", "teamId": "T1", "name": "Brian Wamalwa", "slug": "brian-wamalwa", "position": "GK", "number": 13, "apps": 4, "goals": 0, "age": 22},
+    {"id": "P3", "teamId": "T1", "name": "Allan Were", "slug": "allan-were", "position": "DF", "number": 5, "apps": 16, "goals": 1, "age": 26},
+    {"id": "P4", "teamId": "T1", "name": "Victor Simiyu", "slug": "victor-simiyu", "position": "DF", "number": 4, "apps": 15, "goals": 0, "age": 25},
+    {"id": "P5", "teamId": "T1", "name": "Dennis Wafula", "slug": "dennis-wafula", "position": "DF", "number": 3, "apps": 14, "goals": 0, "age": 27},
+    {"id": "P6", "teamId": "T1", "name": "Eric Wekesa", "slug": "eric-wekesa", "position": "DF", "number": 22, "apps": 9, "goals": 0, "age": 23},
+    {"id": "P7", "teamId": "T1", "name": "Kevin Musungu", "slug": "kevin-musungu", "position": "MF", "number": 8, "apps": 16, "goals": 2, "age": 24},
+    {"id": "P8", "teamId": "T1", "name": "Paul Otieno", "slug": "paul-otieno", "position": "MF", "number": 6, "apps": 15, "goals": 1, "age": 26},
+    {"id": "P9", "teamId": "T1", "name": "Brian Mukhwana", "slug": "brian-mukhwana", "position": "MF", "number": 14, "apps": 11, "goals": 0, "age": 21},
+    {"id": "P10", "teamId": "T1", "name": "James Barasa", "slug": "james-barasa", "position": "MF", "number": 18, "apps": 8, "goals": 0, "age": 20},
+    {"id": "P11", "teamId": "T1", "name": "Dennis Wafula Jr", "slug": "dennis-wafula-jr", "position": "FW", "number": 11, "apps": 16, "goals": 6, "age": 23},
+    {"id": "P12", "teamId": "T1", "name": "Michael Sifuna", "slug": "michael-sifuna", "position": "FW", "number": 9, "apps": 15, "goals": 5, "age": 25},
+    {"id": "P13", "teamId": "T1", "name": "Elijah Wanyonyi", "slug": "elijah-wanyonyi", "position": "FW", "number": 7, "apps": 12, "goals": 3, "age": 22},
+    {"id": "P14", "teamId": "T1", "name": "Samuel Kiptoo", "slug": "samuel-kiptoo", "position": "DF", "number": 2, "apps": 14, "goals": 0, "age": 24},
+    {"id": "P15", "teamId": "T1", "name": "Peter Masinde", "slug": "peter-masinde", "position": "DF", "number": 15, "apps": 10, "goals": 1, "age": 26},
+    {"id": "P16", "teamId": "T1", "name": "John Wekesa", "slug": "john-wekesa", "position": "MF", "number": 10, "apps": 16, "goals": 4, "age": 27},
+    {"id": "P17", "teamId": "T1", "name": "David Namulanda", "slug": "david-namulanda", "position": "MF", "number": 16, "apps": 12, "goals": 2, "age": 23},
+    {"id": "P18", "teamId": "T1", "name": "Collins Ouma", "slug": "collins-ouma", "position": "MF", "number": 17, "apps": 9, "goals": 1, "age": 21},
+    {"id": "P19", "teamId": "T1", "name": "Felix Wanjala", "slug": "felix-wanjala", "position": "FW", "number": 19, "apps": 8, "goals": 2, "age": 20},
+    {"id": "P20", "teamId": "T1", "name": "Moses Simiyu", "slug": "moses-simiyu", "position": "DF", "number": 21, "apps": 7, "goals": 0, "age": 19},
+    {"id": "P21", "teamId": "T1", "name": "Isaac Barasa", "slug": "isaac-barasa", "position": "MF", "number": 20, "apps": 6, "goals": 0, "age": 19},
+    {"id": "P22", "teamId": "T1", "name": "Timothy Wafula", "slug": "timothy-wafula", "position": "GK", "number": 30, "apps": 0, "goals": 0, "age": 18},
+    {"id": "P23", "teamId": "T2", "name": "Brian Limo", "slug": "brian-limo", "position": "GK", "number": 1, "apps": 18, "goals": 0, "age": 29},
+    {"id": "P24", "teamId": "T2", "name": "Paul Wekesa", "slug": "paul-wekesa", "position": "DF", "number": 2, "apps": 17, "goals": 1, "age": 26},
+    {"id": "P25", "teamId": "T2", "name": "Elijah Baraza", "slug": "elijah-baraza", "position": "DF", "number": 5, "apps": 18, "goals": 0, "age": 27},
+    {"id": "P26", "teamId": "T2", "name": "Joseph Kibet", "slug": "joseph-kibet", "position": "MF", "number": 6, "apps": 18, "goals": 2, "age": 25},
+    {"id": "P27", "teamId": "T2", "name": "Mark Sifuna", "slug": "mark-sifuna", "position": "FW", "number": 10, "apps": 18, "goals": 8, "age": 24}
+  ],
+  "fixtures": [
+    {"id": "F1", "round": 1, "home": "T1", "away": "T2", "date": "2026-03-01", "time": "15:00", "homeScore": 2, "awayScore": 1, "status": "completed"},
+    {"id": "F2", "round": 1, "home": "T3", "away": "T4", "date": "2026-03-01", "time": "13:00", "homeScore": 1, "awayScore": 1, "status": "completed"},
+    {"id": "F3", "round": 1, "home": "T5", "away": "T6", "date": "2026-03-02", "time": "15:00", "homeScore": 3, "awayScore": 0, "status": "completed"},
+    {"id": "F4", "round": 1, "home": "T7", "away": "T8", "date": "2026-03-02", "time": "13:00", "homeScore": 0, "awayScore": 2, "status": "completed"},
+    {"id": "F5", "round": 2, "home": "T2", "away": "T3", "date": "2026-03-08", "time": "15:00", "homeScore": null, "awayScore": null, "status": "scheduled"},
+    {"id": "F6", "round": 2, "home": "T4", "away": "T1", "date": "2026-03-08", "time": "13:00", "homeScore": null, "awayScore": null, "status": "scheduled"}
+  ],
+  "standings": [
+    {"teamId": "T2", "played": 18, "won": 11, "drawn": 4, "lost": 3, "gf": 32, "ga": 17, "gd": 15, "points": 37},
+    {"teamId": "T1", "played": 18, "won": 10, "drawn": 5, "lost": 3, "gf": 28, "ga": 16, "gd": 12, "points": 35},
+    {"teamId": "T8", "played": 18, "won": 9, "drawn": 4, "lost": 5, "gf": 25, "ga": 17, "gd": 8, "points": 31},
+    {"teamId": "T5", "played": 18, "won": 8, "drawn": 5, "lost": 5, "gf": 22, "ga": 18, "gd": 4, "points": 29},
+    {"teamId": "T3", "played": 18, "won": 7, "drawn": 6, "lost": 5, "gf": 20, "ga": 18, "gd": 2, "points": 27},
+    {"teamId": "T4", "played": 18, "won": 6, "drawn": 5, "lost": 7, "gf": 18, "ga": 21, "gd": -3, "points": 23},
+    {"teamId": "T6", "played": 18, "won": 4, "drawn": 4, "lost": 10, "gf": 14, "ga": 26, "gd": -12, "points": 16},
+    {"teamId": "T7", "played": 18, "won": 3, "drawn": 3, "lost": 12, "gf": 12, "ga": 38, "gd": -26, "points": 12}
+  ],
+  "topScorers": [
+    {"playerId": "P27", "goals": 8},
+    {"playerId": "P11", "goals": 6},
+    {"playerId": "P12", "goals": 5},
+    {"playerId": "P16", "goals": 4},
+    {"playerId": "P13", "goals": 3}
+  ]
+}
